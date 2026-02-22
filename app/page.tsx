@@ -1,0 +1,17 @@
+import { Header } from "@/components/landing/header";
+import { HeroSection } from "@/components/landing/hero-section";
+import { ServicesSection } from "@/components/landing/services-section";
+import { ContactSection } from "@/components/landing/contact-section";
+import { Footer } from "@/components/landing/footer";
+
+export default function HomePage() {
+  return (
+    <main>
+      <Header />
+      <HeroSection />
+      <ServicesSection />
+      <ContactSection />
+      <Footer />
+    </main>
+  );
+}
